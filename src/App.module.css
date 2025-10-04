@@ -1,0 +1,36 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container[data-compact="true"] .window {
+  max-width: 480px;
+}
+
+.container[data-compact="true"] .cell {
+  width: 20px;
+  height: 20px;
+  font-size: 14px;
+}
+
+.highContrastBody {
+  filter: contrast(1.2);
+}
+
+.banner {
+  margin-top: 8px;
+  padding: 6px 8px;
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset 1px 1px 0 var(--color-highlight), inset -1px -1px 0 var(--color-shadow);
+  background: #ffffe0;
+  font-size: 13px;
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.banner button {
+  white-space: nowrap;
+}

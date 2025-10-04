@@ -1,0 +1,90 @@
+.board {
+  display: inline-flex;
+  flex-direction: column;
+  align-self: center;
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset -1px -1px 0 var(--color-highlight), inset 1px 1px 0 var(--color-shadow);
+  padding: 6px;
+  background: var(--color-background);
+  max-width: 100%;
+  overflow: auto;
+}
+
+.board[data-compact="true"] .cell {
+  width: 20px;
+  height: 20px;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+}
+
+.cell {
+  width: 24px;
+  height: 24px;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.1s ease;
+}
+
+.cell:focus-visible {
+  outline: 1px dotted #000000;
+  outline-offset: -4px;
+}
+
+.cellState-hidden,
+.cellState-question,
+.cellState-flagged {
+  background: var(--color-background);
+  box-shadow: inset -1px -1px 0 var(--color-highlight), inset 1px 1px 0 var(--color-shadow);
+}
+
+.cellState-revealed {
+  background: #bdbdbd;
+  box-shadow: inset 1px 1px 0 var(--color-highlight), inset -1px -1px 0 var(--color-shadow);
+}
+
+.cellValue-1 {
+  color: var(--color-blue);
+}
+
+.cellValue-2 {
+  color: var(--color-green);
+}
+
+.cellValue-3 {
+  color: var(--color-red);
+}
+
+.cellValue-4 {
+  color: var(--color-navy);
+}
+
+.cellValue-5 {
+  color: var(--color-maroon);
+}
+
+.cellValue-6 {
+  color: var(--color-teal);
+}
+
+.cellValue-7 {
+  color: #000000;
+}
+
+.cellValue-8 {
+  color: #707070;
+}
+
+.cellContent {
+  pointer-events: none;
+}

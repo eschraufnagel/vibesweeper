@@ -1,0 +1,17 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th,
+td {
+  border: 1px solid var(--color-border-dark);
+  padding: 4px;
+  text-align: center;
+}
+
+th {
+  background: #000080;
+  color: #ffffff;
+}

@@ -1,0 +1,66 @@
+.menuBar {
+  display: flex;
+  gap: 8px;
+  padding: 0 4px;
+}
+
+.menuGroup {
+  position: relative;
+}
+
+.menuTrigger {
+  border: none;
+  background: transparent;
+  padding: 2px 8px;
+  font-size: 14px;
+  cursor: default;
+}
+
+.menuTrigger:focus-visible {
+  outline: 1px dotted #000000;
+}
+
+.menuTriggerActive {
+  background: #000080;
+  color: #ffffff;
+}
+
+.menuList {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  background: #f0f0f0;
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset -1px -1px 0 var(--color-highlight), inset 1px 1px 0 var(--color-shadow);
+  padding: 2px 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+}
+
+.menuItem {
+  background: transparent;
+  border: none;
+  padding: 2px 16px;
+  text-align: left;
+  font-size: 13px;
+  cursor: default;
+  white-space: pre;
+}
+
+.menuItem:hover,
+.menuItem:focus-visible {
+  background: #000080;
+  color: #ffffff;
+}
+
+.menuItemActive {
+  font-weight: bold;
+}
+
+.menuSeparator {
+  height: 1px;
+  margin: 2px 4px;
+  background: var(--color-shadow);
+}

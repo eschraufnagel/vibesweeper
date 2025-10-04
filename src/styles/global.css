@@ -1,0 +1,56 @@
+:root {
+  --color-background: #c0c0c0;
+  --color-highlight: #ffffff;
+  --color-shadow: #808080;
+  --color-border-dark: #000000;
+  --color-border-light: #dfdfdf;
+  --color-text: #000000;
+  --color-red: #ff0000;
+  --color-blue: #0000ff;
+  --color-green: #008000;
+  --color-maroon: #800000;
+  --color-purple: #800080;
+  --color-teal: #008080;
+  --color-navy: #000080;
+  --color-yellow: #808000;
+  color-scheme: light;
+  font-size: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  font-family: "Microsoft Sans Serif", "Segoe UI", Arial, sans-serif;
+  background-color: var(--color-background);
+  color: var(--color-text);
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}

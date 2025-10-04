@@ -1,0 +1,47 @@
+.window {
+  background: var(--color-background);
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset -1px -1px 0 var(--color-highlight), inset 1px 1px 0 var(--color-shadow);
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  min-width: 320px;
+  max-width: min(100vw - 32px, 640px);
+}
+
+.window__titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #000080, #1084d0);
+  color: #ffffff;
+  padding: 2px 6px;
+  margin: -4px -4px 4px;
+  height: 24px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.window__content {
+  background: var(--color-background);
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset -1px -1px 0 var(--color-shadow), inset 1px 1px 0 var(--color-highlight);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.winButton {
+  appearance: none;
+  background: var(--color-background);
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset -1px -1px 0 var(--color-highlight), inset 1px 1px 0 var(--color-shadow);
+  padding: 4px 12px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.winButton:active {
+  box-shadow: inset 1px 1px 0 var(--color-highlight), inset -1px -1px 0 var(--color-shadow);
+}

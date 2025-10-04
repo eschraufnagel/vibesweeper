@@ -1,0 +1,21 @@
+.counter {
+  display: inline-flex;
+  background: #000000;
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset -1px -1px 0 var(--color-highlight), inset 1px 1px 0 var(--color-shadow);
+  padding: 2px 4px;
+  min-width: 60px;
+  justify-content: center;
+  gap: 2px;
+}
+
+.digit {
+  display: inline-block;
+  width: 18px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1;
+  color: #ff0000;
+  font-family: "Digital-7 Mono", "Courier New", monospace;
+}

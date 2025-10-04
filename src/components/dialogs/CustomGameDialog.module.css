@@ -1,0 +1,20 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 13px;
+}
+
+.field input {
+  width: 100%;
+  padding: 2px 4px;
+  border: 2px solid var(--color-border-dark);
+  box-shadow: inset -1px -1px 0 var(--color-highlight), inset 1px 1px 0 var(--color-shadow);
+  background: var(--color-background);
+}
